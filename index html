@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dunia Sepak Bola</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <div class="logo">SEPAKBOLA<span>.ID</span></div>
+      <nav>
+        <a href="#posisi">Posisi</a>
+        <a href="#jadwal">Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Semangat di Atas Lapangan Hijau</h1>
+    <p>Mengenal peran posisi utama dalam permainan sepak bola, kerja sama tim, dan jadwal pertandingan persahabatan.</p>
+    <a href="#posisi" class="btn">Lihat Posisi Pemain</a>
+  </section>
+
+  <main>
+    <section id="posisi">
+      <h2>Posisi Utama Pemain</h2>
+      <div class="grid-posisi">
+        <article class="kartu">
+          <h3>Penjaga Gawang (GK)</h3>
+          <p>Melindungi gawang dari kebobolan, mengatur lini pertahanan, dan memulai serangan balik.</p>
+        </article>
+        <article class="kartu">
+          <h3>Bek (DF)</h3>
+          <p>Menghentikan serangan lawan, menjaga area penalti, dan membantu mengalirkan bola ke depan.</p>
+        </article>
+        <article class="kartu">
+          <h3>Gelandang (MF)</h3>
+          <p>Menghubungkan pertahanan dan penyerangan, mengatur tempo permainan, serta merebut bola.</p>
+        </article>
+        <article class="kartu">
+          <h3>Penyerang (FW)</h3>
+          <p>Mencetak gol, menekan pertahanan lawan, dan membuka ruang di lini serang.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="jadwal">
+      <h2>Contoh Jadwal Pertandingan</h2>
+      <div class="tabel-bungkus">
+        <table>
+          <thead>
+            <tr>
+              <th>Tanggal</th>
+              <th>Pertandingan</th>
+              <th>Lokasi</th>
+              <th>Waktu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>20 Desember 2026</td>
+              <td>Garuda Muda vs Nusantara FC</td>
+              <td>Stadion Utama</td>
+              <td>15.30 WIB</td>
+            </tr>
+            <tr>
+              <td>24 Desember 2026</td>
+              <td>Bintang Timur vs Rajawali United</td>
+              <td>Lapangan Merdeka</td>
+              <td>16.00 WIB</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dibuat dengan HTML &amp; CSS &bull; Halaman Contoh Bertema Sepak Bola</p>
+  </footer>
+</body>
+</html>
